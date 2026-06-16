@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João Luís - Projetos | Portfólio</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header com Navegação -->
+    <header class="header">
+        <nav class="nav">
+            <ul class="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="curriculo.html">Currículo</a></li>
+                <li><a href="projetos.html" class="active">Projetos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Conteúdo Principal: Projetos -->
+    <main class="main-projetos">
+        <div class="container">
+
+            <section class="intro-section">
+                <h1>Projetos</h1>
+                <p>Aqui estão os projetos desenvolvidos ao longo do curso, com empresa parceira, problema, solução,
+                    tecnologias e minhas contribuições.</p>
+            </section>
+
+            <section class="projetos-section">
+                <h2>Meus Projetos</h2>
+
+                <div style="margin-bottom:20px;">
+                    <label for="filtro">Filtrar projetos:</label>
+                    <select id="filtro" onchange="filtrarProjetos()">
+                        <option value="todos">Todos</option>
+                        <option value="tecnico">Técnico</option>
+                        <option value="graduacao">Graduação</option>
+                    </select>
+                </div>
+
+                <div class="projetos-grid" id="listaProjetos">
+
+                    <!-- ===================== PROJETO 1 ===================== -->
+                    <div class="projeto-card" data-categoria="tecnico">
+                        <span class="semestre-badge">Técnico — 2024</span>
+                        <h3>ScanViewTCC — Controle de Acesso a Laboratórios Escolares</h3>
+
+                        <p class="projeto-meta">
+                            <span>Empresa Parceira:</span> Etec São José dos Campos
+                        </p>
+
+                        <p class="projeto-meta">
+                            <span>Tipo de Sistema:</span> Web + Aplicativo Mobile + Hardware (Arduino)
+                        </p>
+
+                        <!-- Informações expandíveis -->
+                        <details class="projeto-details">
+                            <summary>Ver detalhes do projeto</summary>
+                            <div class="details-content">
+
+                                <div class="details-block">
+                                    <h4>Problema</h4>
+                                    <p>
+                                        Os laboratórios de informática da instituição não possuíam um sistema de
+                                        controle de acesso que permitisse a gestão adequada do ambiente, tampouco uma
+                                        ferramenta formal para o registro de ocorrências relacionadas ao mau
+                                        funcionamento dos equipamentos por parte de alunos e professores. Não havia
+                                        controle de entrada e saída dos usuários, e a comunicação sobre defeitos nos
+                                        computadores era realizada de maneira informal, por meio de relatos verbais.
+                                        Essa prática dificultava o rastreamento de equipamentos danificados e a
+                                        identificação de responsáveis por eventuais incidentes. A ausência de mecanismos
+                                        eficientes de gestão comprometia a segurança patrimonial da instituição, além de
+                                        contribuir para perdas de equipamentos e dificuldades no acompanhamento das
+                                        condições de uso e manutenção dos recursos tecnológicos.
+                                    </p>
+                                </div>
+
+                                <div class="details-block">
+                                    <h4>Solução</h4>
+                                    <p>
+                                        Foi desenvolvido o <strong>ScanViewTCC</strong>, um sistema integrado composto
+                                        por um site web para gestão dos equipamentos dos laboratórios, um aplicativo
+                                        mobile para
+                                        monitoramento em tempo real, tendo a mesma função que o site e um hardware
+                                        baseado em Arduino para leitura e
+                                        controle físico do acesso. O sistema permite registrar e controlar a entrada e
+                                        saída de alunos nos laboratórios por meio de sensores de presença, que
+                                        detectavam movimentos, que ficavam
+                                        armazenandos em um banco MySQL e exibindo relatórios de uso e histórico
+                                        de acessos no painel web.
+                                    </p>
+                                </div>
+
+                                <div class="details-block">
+                                    <h4>Link do Repositório</h4>
+                                    <a href="https://github.com/ScanViewTCC" target="_blank" rel="noopener noreferrer"
+                                        class="btn-projeto" style="display:inline-block; margin-top:0;">
+                                        Ver no GitHub
+                                    </a>
+                                </div>
+
+                                <div class="details-block">
+                                    <h4>Tecnologias Utilizadas</h4>
+                                    <ul>
+                                        <li><strong>HTML/CSS e JavaScript</strong> — Desenvolvimento do site web
+                                            (front-end)</li>
+                                        <li><strong>MySQL</strong> — Banco de dados para armazenamento de acessos e
+                                            usuários</li>
+                                        <li><strong>React Native</strong> — Desenvolvimento do aplicativo mobile</li>
+                                        <li><strong>Firebase</strong> — Autenticação e sincronização em tempo real no
+                                            app</li>
+                                        <li><strong>Arduino e C++</strong> — Programação do hardware de controle físico
+                                            de acesso</li>
+                                    </ul>
+                                </div>
+
+                                <div class="details-block">
+                                    <h4>Contribuições Pessoais</h4>
+                                    <p>
+                                        Atuei como Desenvolvedor e fui responsável por toda a documentação técnica
+                                        do projeto, incluindo o manual do usuário, diagramas de caso de uso e o
+                                        documento de requisitos. No aplicativo mobile, desenvolvi as telas de
+                                        login, histórico de acessos e notificações usando React Native, integrando
+                                        com o Firebase Authentication para gerenciamento de sessão. No site web,
+                                        contribuí com o desenvolvimento das páginas em geral, utilizando HTML, CSS e
+                                        JavaScript.
+                                    </p>
+                                </div>
+
+                                <div class="details-block">
+                                    <h4>Hard Skills</h4>
+                                    <div>
+                                        <span class="skill-tag">HTML/CSS <span class="skill-nivel">— Faço com
+                                                autonomia</span></span>
+                                        <span class="skill-tag">JavaScript <span class="skill-nivel">— Faço com
+                                                ajuda</span></span>
+                                        <span class="skill-tag">MySQL <span class="skill-nivel">— Faço com
+                                                autonomia</span></span>
+                                        <span class="skill-tag">React Native <span class="skill-nivel">— Faço com
+                                                autonomia</span></span>
+                                        <span class="skill-tag">Firebase <span class="skill-nivel">— Faço com Ajuda
+                                            </span></span>
+                                        <span class="skill-tag">Arduino/C++ <span class="skill-nivel">— Faço com
+                                                ajuda</span></span>
+                                    </div>
+
+                                </div>
+
+                                <div class="details-block">
+                                    <h4>Soft Skills</h4>
+                                    <ul>
+                                        <li>
+                                            Comunicação e trabalho em equipe: Durante uma das reuniões diárias que
+                                            tinhamos, houve conflito na organização
+                                            das tarefas, na qual pude usar minhas habilidades de comunicação para
+                                            entrarmos em consenso distribuição de responsabilidades.
+                                        </li>
+                                        <li>
+                                            Organização e gestão do tempo: Fui responsável pela elaboração da
+                                            documentação técnica do projeto e organizei as atividades para conciliar
+                                            essa demanda com o desenvolvimento do aplicativo e do site e hardware,
+                                            garantindo a
+                                            entrega dentro dos prazos estabelecidos.
+                                        </li>
+                                    </ul>
+                                </div>
+
+                            </div>
+                        </details>
+                    </div>
+
+                    <!-- ===================== PROJETO 2 ===================== -->
+                    <div class="projeto-card" data-categoria="graduacao">
+                        <span class="semestre-badge">1º Semestre Graduação — 2025-2</span>
+                        <h3>API 1º Sem — Análise do Censo de 2022</h3>
+
+                        <p class="projeto-meta">
+                            <span>Empresa Parceira:</span> FATEC SJC - Prof. Jessen Vidal — Professor Responsável:
+                            Fernando Masanori
+                        </p>
+
+                        <p class="projeto-meta">
+                            <span>Tipo de Sistema:</span> Web
+                        </p>
+
+                        <details class="projeto-details">
+                            <summary>Ver detalhes do projeto</summary>
+                            <div class="details-content">
+
+                                <div class="details-block">
+                                    <h4>Problema</h4>
+                                    <p>
+                                        A Secretaria de Planejamento Urbano de São José dos Campos possui uma grande
+                                        quantidade de dados do Censo Demográfico, mas enfrenta desafios para
+                                        transformá-los em informações estratégicas e visuais que auxiliem na gestão
+                                        municipal.
+                                    </p>
+                                </div>
+
+                                <div class="details-block">
+                                    <h4>Solução</h4>
+                                    <p>
+                                        A solução proposta para a Secretaria de Planejamento Urbano consiste na
+                                        realização de uma análise detalhada dos dados do Censo Demográfico, com foco na
+                                        cidade de São José dos Campos. O estudo concentra-se especialmente na população
+                                        jovem, compreendida na faixa etária de 15 a 29 anos.
+                                    </p>
+                                </div>
+
+                                <div class="details-block">
+                                    <h4>Link do Repositório</h4>
+                                    <a href="https://github.com/koitech-API/Documentos.git" target="_blank"
+                                        rel="noopener noreferrer" class="btn-projeto"
+                                        style="display:inline-block; margin-top:0;">
+                                        Ver no GitHub
+                                    </a>
+                                </div>
+
+                                <div class="details-block">
+                                    <h4>Tecnologias Utilizadas</h4>
+                                    <ul>
+                                        <li><strong>HTML/CSS e JavaScript</strong> — Desenvolvimento do front-end do
+                                            site</li>
+                                        <li><strong>Python</strong> — Análise e tratamento dos dados do censo</li>
+                                        <li><strong>Flask</strong> — Back-end e exposição das rotas da API</li>
+                                        <li><strong>Pandas e Numpy</strong> — Manipulação e processamento dos dados
+                                            brutos</li>
+                                        <li><strong>Matplotlib</strong> — Geração de gráficos e visualizações
+                                            estatísticas</li>
+                                        <li><strong>Google Colab</strong> — Ambiente de análise exploratória dos dados
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="details-block">
+                                    <h4>Contribuições Pessoais</h4>
+                                    <p>
+                                        Neste projeto, atuei como desenvolvedor em conjunto com a equipe, participando
+                                        tanto das atividades de front-end quanto de back-end. Fui responsável pelo
+                                        tratamento e análise dos dados do Censo do IBGE, utilizando o ambiente Google
+                                        Colab para exploração dos conjuntos de dados. Empreguei a linguagem Python e
+                                        bibliotecas especializadas, como Pandas e NumPy, para a manipulação e o
+                                        processamento dos dados brutos, além do Matplotlib para a geração de gráficos e
+                                        visualizações estatísticas, contribuindo para a obtenção de informações
+                                        relevantes e para a tomada de decisões baseada em dados.
+                                    </p>
+                                </div>
+
+                                <div class="details-block">
+                                    <h4>Hard Skills</h4>
+                                    <div>
+                                        <span class="skill-tag">HTML/CSS <span class="skill-nivel">— Faço com
+                                                autonomia</span></span>
+                                        <span class="skill-tag">JavaScript <span class="skill-nivel">— Faço com
+                                                ajuda</span></span>
+                                        <span class="skill-tag">Python <span class="skill-nivel">— Faço com
+                                                ajuda</span></span>
+                                        <span class="skill-tag">Flask <span class="skill-nivel">— Faço com
+                                                ajuda</span></span>
+                                        <span class="skill-tag">Pandas/Numpy <span class="skill-nivel">— Faço com
+                                                ajuda</span></span>
+                                        <span class="skill-tag">Matplotlib <span class="skill-nivel">— Ouvi
+                                                falar</span></span>
+                                    </div>
+                                </div>
+
+                                <div class="details-block">
+                                    <h4>Soft Skills</h4>
+                                    <ul>
+                                        <li>Pensamento analítico: Um dos desafios do projeto foi transformar grandes
+                                            volumes de dados em informações compreensíveis. Para isso, analisei os
+                                            resultados obtidos e utilizei o Matplotlib para criar visualizações
+                                            estatísticas que facilitassem a interpretação dos dados.</li>
+
+                                        <li>Adaptabilidade: Ao longo do projeto, foi necessário aprender e utilizar
+                                            ferramentas como Flask e bibliotecas de análise de dados em Python. Busquei
+                                            documentação e materiais de apoio para me adaptar às tecnologias e
+                                            contribuir para o desenvolvimento da solução.</li>
+                                    </ul>
+                                </div>
+
+                            </div>
+                        </details>
+                    </div>
+
+                    <!-- ===================== PROJETO 3 ===================== -->
+                    <div class="projeto-card" data-categoria="graduacao">
+                        <span class="semestre-badge">2º Semestre Graduação — 2026-1</span>
+                        <h3>API 2º Sem — Plataforma de Normas Aeronáuticas </h3>
+
+                        <p class="projeto-meta">
+                            <span>Empresa Parceira:</span> AKAER / FATEC SJC - Prof. Jessen Vidal — Professor
+                            Responsável: Cláudio Etelvino de Lima
+                        </p>
+
+                        <p class="projeto-meta">
+                            <span>Tipo de Sistema:</span> Web
+                        </p>
+
+                        <details class="projeto-details">
+                            <summary>Ver detalhes do projeto</summary>
+                            <div class="details-content">
+
+                                <div class="details-block">
+                                    <h4>Problema</h4>
+                                    <p>
+                                        Nosso cliente utiliza uma grande quantidade de normas técnicas em suas
+                                        atividades de engenharia, que são fundamentais para garantir conformidade e
+                                        qualidade nos projetos. No entanto, a busca e identificação das normas
+                                        aplicáveis ainda é um processo demorado e pouco estruturado, dificultando o
+                                        acesso rápido às informações necessárias e impactando a eficiência das
+                                        atividades técnicas.
+                                    </p>
+                                </div>
+
+                                <div class="details-block">
+                                    <h4>Solução</h4>
+                                    <p>
+                                        A solução proposta consiste no desenvolvimento de um sistema para gerenciamento
+                                        de normas técnicas, permitindo organizar, registrar e consultar normas de forma
+                                        estruturada. A plataforma oferecerá recursos de busca, classificação e
+                                        rastreabilidade das informações, facilitando o acesso às normas aplicáveis e
+                                        tornando o processo mais ágil e eficiente.
+                                    </p>
+                                </div>
+
+                                <div class="details-block">
+                                    <h4>Link do Repositório</h4>
+                                    <a href="https://github.com/KoiTech-Aero" target="_blank" rel="noopener noreferrer"
+                                        class="btn-projeto" style="display:inline-block; margin-top:0;">
+                                        Ver no GitHub
+                                    </a>
+                                </div>
+
+                                <div class="details-block">
+                                    <h4>Tecnologias Utilizadas</h4>
+                                    <ul>
+                                        <li><strong>HTML/CSS e JavaScript</strong> — Desenvolvimento do front-end</li>
+                                        <li><strong>TypeScript</strong> — Tipagem estática no back-end</li>
+                                        <li><strong>Fastify</strong> — Framework HTTP para criação das rotas da API REST
+                                        </li>
+                                        <li><strong>Prisma ORM</strong> — Mapeamento objeto-relacional e migrations do
+                                            banco</li>
+                                        <li><strong>MySQL</strong> — Banco de dados relacional para armazenamento das
+                                            normas</li>
+                                        <li><strong>Node.js</strong> — Ambiente de execução do servidor</li>
+                                        <li><strong>Docker</strong> — Containerização do ambiente de desenvolvimento
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="details-block">
+                                    <h4>Contribuições Pessoais</h4>
+                                    <p>
+                                        [Descreva aqui seu papel no Scrum e suas contribuições específicas, com no
+                                        mínimo 5 linhas.]
+                                    </p>
+                                </div>
+
+                                <div class="details-block">
+                                    <h4>Hard Skills</h4>
+                                    <div>
+                                        <span class="skill-tag">HTML/CSS <span class="skill-nivel">— Faço com
+                                                autonomia</span></span>
+                                        <span class="skill-tag">JavaScript <span class="skill-nivel">— Faço com
+                                                ajuda</span></span>
+                                        <span class="skill-tag">TypeScript <span class="skill-nivel">— Faço com
+                                                ajuda</span></span>
+                                        <span class="skill-tag">Fastify <span class="skill-nivel">— Faço com
+                                                ajuda</span></span>
+                                        <span class="skill-tag">Prisma ORM <span class="skill-nivel">— Faço com
+                                                autonomia</span></span>
+                                        <span class="skill-tag">MySQL <span class="skill-nivel">— Faço com
+                                                autonomia</span></span>
+                                        <span class="skill-tag">Docker <span class="skill-nivel">— Ouvi
+                                                falar</span></span>
+                                    </div>
+                                </div>
+
+                                <div class="details-block">
+                                    <h4>Soft Skills</h4>
+                                    <ul>
+                                        <li>Resolução de problemas: Durante o desenvolvimento do front-end encontrei
+                                            dificuldade para incrementar as rotas do back-end (servidor) para serem
+                                            consumidas no front-end. Realizei testes e ajustes para garantir a
+                                            que as informações estavam corretas e todas percorrendo seu devido caminho.
+                                        </li>
+
+                                        <li>Gestão do Tempo: Foi necessário conciliar as demandas do projeto com as provas da faculdade com os
+                                            prazos estabelecidos pela metodologia ágil adotada
+                                            pela equipe, garantindo a entrega das funcionalidades previstas para cada
+                                            sprint.</li>
+                                    </ul>
+                                </div>
+
+                            </div>
+                        </details>
+                    </div>
+
+                </div><!-- fim projetos-grid -->
+            </section>
+
+            <!-- Área Admin (mantida do original) -->
+            <section id="admin-area" style="margin-top:40px;">
+                <button onclick="acessarAdmin()">Área do administrador</button>
+                <div id="form-admin" style="display:none; margin-top:20px;">
+                    <h3>Adicionar novo projeto</h3>
+                    <input type="text" id="tituloProjeto" placeholder="Título do projeto"><br><br>
+                    <textarea id="descricaoProjeto" placeholder="Descrição"></textarea><br><br>
+                    <input type="text" id="tecnologiasProjeto" placeholder="Tecnologias"><br><br>
+                    <input type="text" id="linkProjeto" placeholder="Link GitHub"><br><br>
+                    <select id="categoriaProjeto">
+                        <option value="tecnico">Técnico</option>
+                        <option value="graduacao">Graduação</option>
+                    </select>
+                    <br><br>
+                    <button onclick="adicionarProjeto()">Adicionar Projeto</button>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 João Luís. Todos os direitos reservados.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
